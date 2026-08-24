@@ -12,6 +12,9 @@ Parametric router table and bit simulation engine for Autodesk® Fusion 360™ f
 * **Smart Planar Referencing:** Derives virtual intersection paths from simple Table and Fence planar face selections[cite: 2, 3].
 
 ---
+## Getting the Add-in
+**Router Table** is available exclusively on the [Autodesk App Store](https://apps.autodesk.com).
+---
 
 ## Installation
 
