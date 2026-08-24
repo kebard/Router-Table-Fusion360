@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fusion 360 & Local Acceptance Markers
+.eula_accepted
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution / Packaging Build Artifacts
+build/
+dist/
+*.egg-info/
