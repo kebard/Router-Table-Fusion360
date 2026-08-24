@@ -1,0 +1,79 @@
+END-USER LICENSE AGREEMENT (EULA) FOR ROUTER TABLE ADD-IN
+
+Last Updated: August 23, 2026
+
+IMPORTANT: PLEASE READ THIS AGREEMENT CAREFULLY BEFORE DOWNLOADING, INSTALLING, COPYING, OR USING THIS SOFTWARE.
+
+This End-User License Agreement ("Agreement" or "EULA") is a legally binding contract between Adam Jacob Drabek ("Licensor", "Author", or "Developer") and you (either an individual or a single legal entity, hereinafter referred to as "Licensee" or "User") regarding the use of the software add-in known as "Router Table" (including its user interface commands such as "Router"), comprising all associated source code, compiled bytecode (.pyc), geometric algorithms, graphical assets, icons, documentation, and metadata (collectively, the "Software").
+
+BY DOWNLOADING, INSTALLING, RUNNING, ACCESSING, OR CLICKING "OK" OR "ACCEPT" TO ANY DIALOG PRESENTED BY THIS SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THE TERMS OF THIS AGREEMENT, DO NOT INSTALL, COPY, EXECUTE, OR USE THE SOFTWARE, AND DELETE ALL COPIES IMMEDIATELY.
+
+================================================================================
+1. GRANT OF LICENSE
+================================================================================
+(a) Non-Exclusive, Limited License: Licensor grants Licensee a revocable, personal, non-exclusive, non-transferable, non-sublicensable, limited license to install and execute the Software solely as an add-in within Autodesk(R) Fusion 360(TM) in accordance with this Agreement.
+(b) Reservation of Rights: Licensor reserves all rights not expressly granted to Licensee. No title, ownership, or intellectual property rights are transferred to Licensee under this Agreement.
+
+================================================================================
+2. INTELLECTUAL PROPERTY & OWNERSHIP
+================================================================================
+(a) Proprietary Rights: The Software—including its underlying parametric cross-section algorithms, planar intersection routines, rigid-body kinematic simulation mathematics, spacer clearance logic, and user interface selection and arrangement—is the proprietary intellectual property of Adam Jacob Drabek and is protected by United States copyright laws, international treaty provisions, trade secret laws, and other applicable intellectual property statutes.
+(b) Selection and Arrangement: All structural code organization, user interface hierarchies, preset lookups, artistic expressions, digital watermarks, and embedded author signatures within the codebase are protected under U.S. copyright compilation and selection-and-arrangement doctrines.
+
+================================================================================
+3. RESTRICTIONS ON USE & ANTI-REVERSE ENGINEERING
+================================================================================
+Licensee shall NOT, directly or indirectly:
+(a) Decompile, disassemble, reverse engineer, decrypt, extract, or otherwise attempt to derive the source code, underlying ideas, algorithms, or structural logic of the Software or any compiled files (.pyc, bytecode, or obfuscated modules) associated therewith.
+(b) Modify, adapt, translate, port, or create derivative works based upon the Software or its geometric transformation mathematics.
+(c) Rent, lease, lend, sell, sublicense, distribute, publish, host on a server/timeshare, or commercially exploit the Software without express prior written consent from Adam Jacob Drabek.
+(d) Remove, alter, obscure, or bypass any proprietary copyright notices, author watermarks, digital fingerprints, or clickwrap/EULA enforcement files (including, but not limited to, .eula_accepted markers).
+(e) Repackage or redistribute the Software, whether in standalone form or as part of any third-party CAD/CAM suite, digital library, or online marketplace.
+
+================================================================================
+4. PHYSICAL FABRICATION & MACHINING DISCLAIMER (CRITICAL)
+================================================================================
+(a) Informational Simulation Only: The Software is designed solely as a digital modeling and preview aid inside computer-aided design software. It simulates mathematical representations of router bits, bearing offsets, spacer heights, and spindle tilt kinematics.
+(b) No Real-World Machining Guarantee: Licensor makes no representations or warranties that digital cuts, sweep features, or clearances modeled within the Software will reflect real-world tooling behavior, physical clearances, feed rates, spindle vibration, tool deflection, kickback, or safe woodworking/machining practices.
+(c) Operator Responsibility: Licensee assumes full and exclusive responsibility for verifying all tool dimensions, physical fence setups, spindle speeds, material integrity, and physical collision boundaries before powering or operating any router table, CNC router, shaper, or milling machine.
+
+================================================================================
+5. DISCLAIMER OF WARRANTIES
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
+(a) THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND.
+(b) LICENSOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AND NON-INFRINGEMENT.
+(c) LICENSOR DOES NOT WARRANT THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, COMPATIBLE WITH FUTURE VERSIONS OF AUTODESK(R) FUSION 360(TM), OR FREE FROM GEOMETRIC INTERSECTION FAILURES (SUCH AS SWEEP/BOOLEAN BODY COMPUTATION ERRORS).
+
+================================================================================
+6. LIMITATION OF LIABILITY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
+(a) IN NO EVENT SHALL ADAM JACOB DRABEK BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, PROFITS, OR BUSINESS; PHYSICAL INJURY, BODILY HARM, PROPERTY DAMAGE, OR MACHINE DAMAGE) ARISING IN ANY WAY OUT OF THE INSTALLATION, USE, OR INABILITY TO USE THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+(b) UNDER NO CIRCUMSTANCES SHALL LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING UNDER OR RELATED TO THIS AGREEMENT EXCEED THE ACTUAL AMOUNT PAID BY LICENSEE (IF ANY) SPECIFICALLY FOR THE SOFTWARE LICENSE.
+
+================================================================================
+7. TERMINATION
+================================================================================
+(a) This Agreement is effective until terminated.
+(b) Licensee's rights under this license will terminate automatically without notice from Licensor if Licensee fails to comply with any term(s) of this Agreement.
+(c) Upon termination, Licensee must immediately cease all use of the Software and destroy all copies, full or partial, in Licensee's possession or control.
+
+================================================================================
+8. GOVERNING LAW & DISPUTE RESOLUTION
+================================================================================
+(a) This Agreement shall be governed by and construed in accordance with the laws of the United States and the State of Licensor's primary residence, without regard to conflict of law principles.
+(b) Any legal action, suit, or proceeding arising out of or relating to this Software or Agreement shall be instituted exclusively in the federal or state courts situated in the jurisdiction of Licensor's residence or principal place of business, and each party irrevocably submits to the jurisdiction of such courts.
+
+================================================================================
+9. ENTIRE AGREEMENT & SEVERABILITY
+================================================================================
+(a) This Agreement constitutes the entire agreement between Licensee and Licensor regarding the Software and supersedes all prior or contemporaneous communications, proposals, or representations.
+(b) If any provision of this Agreement is held to be invalid, illegal, or unenforceable, the remaining provisions shall continue in full force and effect.
+
+================================================================================
+10. CONTACT & NOTICES
+================================================================================
+For licensing inquiries, permissions, or copyright concerns, contact the Licensor:
+Adam Jacob Drabek
+Email: drabekaj@gmail.com
